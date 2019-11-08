@@ -1,0 +1,1 @@
+Use this option to rename assets or gameObjects.
