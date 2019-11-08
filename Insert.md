@@ -1,0 +1,1 @@
+Use this option to insert a string to an asset or gameObject name.
