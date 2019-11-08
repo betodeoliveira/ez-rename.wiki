@@ -1,0 +1,1 @@
+Use this option to replace part of an asset or gameObject name.
