@@ -1,0 +1,1 @@
+Use this option to remove an amount of chars from an asset or gameObject name.
