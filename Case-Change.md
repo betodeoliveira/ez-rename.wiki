@@ -1,0 +1,1 @@
+Use this option to change the case of an asset or gameObject name.
